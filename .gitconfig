@@ -2,7 +2,8 @@
 # man git-config
 [user]
   name = Changsu Im
-  email = imcxsu@gmail.com
+[include]
+  path = ~/.gitconfig.local-private
 [core]
   # hooksPath = ./.githooks # ~/.githooks
   editor = vim
