@@ -130,11 +130,6 @@ export NVM_DIR="$HOME/.nvm"
 # FZF configuration
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
-# The following lines have been added by Docker Desktop to enable Docker CLI completions.
-fpath=($HOME/.docker/completions $fpath)
-autoload -Uz compinit
-compinit
-# End of Docker CLI completions
 
 # Added by Antigravity
 export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
