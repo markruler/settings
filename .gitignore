@@ -174,12 +174,14 @@ dwhelper/
 # AI agent
 /.agentcore/
 .antigravity/
+.antigravity-ide/
 .claude.json.backup.*
 .claude/*
 !.claude/CLAUDE.md
 !.claude/settings.json
 .claude.json
 .claude.json.backup
+.claude.json.tmp.*
 .copilot/
 .cursor/
 .gemini/
@@ -190,4 +192,41 @@ dwhelper/
 
 # test
 .testcontainers.properties
+.docker-java.properties
+
+# Tool caches and temp pointers
+.skiko/
+.bigfall*_wd
+
+# Token files and directories
+*[tT][oO][kK][eE][nN]*
+
+# Grok Bot / local agents (credentials, runtime state)
+.grokbot/
+.agents/
+.agent-hooks-backup-*/
+.config/fish/completions/grok.fish
+
+# Agent orchestration (own local git repo) and its working data
+/agent-orchestration/
+/agent-orchestration-jobs/
+/agent-orchestration-backups/
+/agent-orchestration.backup-*
+/agent-tools/
+/agent-xfer/
+/terminals/
+/worktrees/
+/work-worktrees/
+
+# Issue scratch dirs and archives
+/autoissue-*
+*.tar.gz
+*.tgz
+
+# Dev certs, backups, recordings
+.aspnet/
+*.bak-*
+*.mov
+
+/ai-team-monitoring/
 /jenkins-backups/
